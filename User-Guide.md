@@ -27,6 +27,8 @@
 
 1. In the top right corner, click Login and then click Sign in.
 
+![Click to Sign In](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/signinclick.PNG)
+
 2. You will then reach the Sign In Page so you can sign in to your account.
 
 ![Sign In](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/signin.PNG)
@@ -35,17 +37,31 @@
 
 1. Click on the View Movies Tab on the NavBar. 
 
+![View Movies](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/viewclick.PNG)
+
 2. When on the View Movies Page, click on the Add a Review Button.
+
+![Add Review](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/view.PNG)
 
 3. This should lead you to the review page when you can create a review for a movie.
 
+![Rate](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/rate.PNG)
+
 4. Once you have filled in all fields, press the submit button to submit your review. You will then be redirected back to the home page.
+
+
 
 ### View Reviews of a Movie:
 
 1. Click on the View Movies Tab on the NavBar. 
 
+![View Movies](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/viewclick.PNG)
+
 2. When on the View Movies Page, click on the Check Reviews for [movie] Button. Click the button that specifies the movie you want to see the reviews for.
 
+![Check Reviews](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/view2.PNG)
+
 3. You will then be redirected to the page where you can view the reviews of that movie.
+
+![Review](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/review.PNG)
 
