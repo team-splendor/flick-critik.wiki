@@ -65,3 +65,8 @@
 
 ![Review](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/review.PNG)
 
+### Admin Feature:
+
+There is an admin feature for this app which allows the admin to delete accounts or reviews. Here is what the admin page looks like when signed in on the admin account.
+
+![Admin](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/admin.PNG)
