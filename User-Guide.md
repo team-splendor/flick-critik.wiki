@@ -70,3 +70,20 @@
 There is an admin feature for this app which allows the admin to delete accounts or reviews. Here is what the admin page looks like when signed in on the admin account.
 
 ![Admin](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/admin.PNG)
+
+## Security Notes and Disclaimers
+
+Team Splendor is a group of students formed from the ICS 427: Software Quality Assurance class Summer 2020 class. We have made this application as a project in the class within the six weeks we had. Although the product is lacking in some ways, we have the basic functionality down and we have set it up so that in the future, should we decide to revisit it, we can add more innovative ideas to the project.
+
+We, Team Splendor, take security very seriously as the team behind Flick Critik. We intend to only ask for the information needed so that your privacy is conserved. We also make sure that we made our application secure by following the Secure Development Lifecycle procedures that were taught to us in the class mentioned.  
+
+As the creators of Flick Critik, we have created this app for users to use at their own risk. We emphasize the fact that this is an open source project so anyone can have access to the code that we have used for this app. We encourage you as the user to use Flick Critik the way you want, but we are also not responsible for any of the actions that you take while using this app or any damages that may ensue. 
+
+## Copyright 
+
+Copyright ©️ 2020 Team Splendor
+
+This app was created by Team Splendor where the members are the students mentioned on the Contact Us Page. Reproduction and redistribution of the product is prohibited expect for the following:
+
+- using the product locally for personal and non-commercial use
+- a third party for personal use provided that this repository is given as the source
