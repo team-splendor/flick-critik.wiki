@@ -49,7 +49,7 @@
 
 4. Once you have filled in all fields, press the submit button to submit your review. You will then be redirected back to the home page.
 
-
+![Submit Review](https://github.com/team-splendor/flick-critik/blob/master/app/public/images/submitrev.PNG)
 
 ### View Reviews of a Movie:
 
